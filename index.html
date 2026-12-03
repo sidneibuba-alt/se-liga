@@ -1,0 +1,355 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Notícia sobre o programa Se Liga PR e a educação no Paraná.">
+<title>Se Liga PR | Notícias da Educação</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f8;
+  color: #252525;
+  line-height: 1.7;
+}
+
+.container {
+  width: 90%;
+  max-width: 1050px;
+  margin: auto;
+}
+
+.topo {
+  background: #075b36;
+  color: white;
+  padding: 20px 0;
+  border-bottom: 4px solid #f2c230;
+}
+
+.topo-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #f2c230;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #f2c230;
+}
+
+.categoria {
+  margin-top: 40px;
+  color: #087341;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+article {
+  background: white;
+  padding: 35px;
+  margin: 15px 0 30px;
+  border-radius: 10px;
+  box-shadow: 0 3px 15px #0000000c;
+}
+
+h1 {
+  font-size: clamp(30px, 5vw, 43px);
+  line-height: 1.2;
+  color: #173b2b;
+  margin-bottom: 18px;
+}
+
+.subtitulo {
+  font-size: 19px;
+  color: #666;
+  margin-bottom: 22px;
+}
+
+.informacoes {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+  padding: 15px 0;
+  margin-bottom: 25px;
+  color: #777;
+  font-size: 13px;
+}
+
+figure {
+  margin-bottom: 30px;
+}
+
+.foto-escola {
+  display: block;
+  width: 100%;
+  max-height: 520px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+figcaption {
+  color: #777;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.texto-noticia {
+  max-width: 850px;
+  margin: auto;
+}
+
+.texto-noticia p {
+  font-size: 17px;
+  margin-bottom: 22px;
+  text-align: justify;
+}
+
+.compartilhar {
+  margin-top: 30px;
+  text-align: center;
+}
+
+button {
+  background: #087341;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 13px 25px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #064b2c;
+}
+
+.sobre {
+  background: #e6f1e9;
+  border-left: 5px solid #087341;
+  padding: 25px;
+  margin-bottom: 35px;
+  border-radius: 5px;
+}
+
+.sobre h2 {
+  color: #075b36;
+  margin-bottom: 10px;
+}
+
+footer {
+  background: #173b2b;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+@media (max-width: 650px) {
+  .topo-content {
+    flex-direction: column;
+  }
+
+  nav {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  article {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+
+  .subtitulo {
+    font-size: 17px;
+  }
+
+  .informacoes {
+    flex-direction: column;
+  }
+
+  .texto-noticia p {
+    font-size: 16px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="topo">
+  <div class="container topo-content">
+    <a href="#" class="logo">SE LIGA <span>PR</span></a>
+
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#noticia">Notícia</a>
+      <a href="#sobre">Sobre o programa</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container" id="inicio">
+
+  <div class="categoria">EDUCAÇÃO • PARANÁ</div>
+
+  <article id="noticia">
+
+    <h1>
+      Se Liga PR reforça a aprendizagem e amplia oportunidades nas escolas do Paraná
+    </h1>
+
+    <p class="subtitulo">
+      Programa estadual promove recuperação de conteúdos e fortalece o aprendizado dos estudantes da rede pública.
+    </p>
+
+    <div class="informacoes">
+      <span>Redação Se Liga PR</span>
+      <span>03 de dezembro de 2026</span>
+    </div>
+
+    <figure>
+      <img
+        src="https://commons.wikimedia.org/wiki/Special:FilePath/Pi%C3%AAn_Col%C3%A9gio_Estadual_Frederico_Guilherme_Giese.JPG?width=1600"
+        alt="Colégio Estadual Frederico Guilherme Giese"
+        class="foto-escola">
+
+      <figcaption>
+        Colégio Estadual Frederico Guilherme Giese, localizado em Piên (PR).
+      </figcaption>
+    </figure>
+
+    <div class="texto-noticia">
+
+      <p>
+        A educação paranaense conta com iniciativas que buscam melhorar
+        o desempenho escolar e garantir mais oportunidades aos estudantes.
+        Entre elas está o programa Se Liga! É tempo de aprender mais!,
+        desenvolvido pela Secretaria de Estado da Educação do Paraná.
+      </p>
+
+      <p>
+        Criado em 2019, o programa tem como objetivo recuperar conteúdos,
+        reforçar conhecimentos e aprofundar a aprendizagem dos alunos
+        que apresentam dificuldades durante o ano letivo. As atividades
+        envolvem metodologias práticas, revisão de conteúdos e colaboração
+        entre os próprios estudantes.
+      </p>
+
+      <p>
+        Em Piên, o Colégio Estadual Frederico Guilherme Giese faz parte
+        da rede estadual de ensino e representa a importância da educação
+        pública para o desenvolvimento da comunidade. A instituição oferece
+        Ensino Fundamental, Ensino Médio e Educação Profissional.
+      </p>
+
+      <p>
+        A proposta do Se Liga PR destaca que aprender é um processo contínuo.
+        Com acompanhamento pedagógico e participação dos estudantes,
+        a iniciativa busca fortalecer conhecimentos, superar dificuldades
+        e preparar os jovens para novos desafios escolares.
+      </p>
+
+    </div>
+
+    <div class="compartilhar">
+      <button id="compartilhar">
+        Compartilhar notícia
+      </button>
+    </div>
+
+  </article>
+
+  <section class="sobre" id="sobre">
+    <h2>Sobre o Se Liga PR</h2>
+
+    <p>
+      O programa busca fortalecer a aprendizagem dos estudantes da rede
+      estadual do Paraná por meio de recuperação, reforço e aprofundamento
+      dos conteúdos escolares.
+    </p>
+  </section>
+
+  <footer>
+    <p>Se Liga PR © 2026 — Informação e educação.</p>
+    <p>Notícias que aproximam a escola da comunidade.</p>
+  </footer>
+
+</main>
+
+<script>
+const botaoCompartilhar = document.getElementById("compartilhar");
+
+botaoCompartilhar.addEventListener("click", async () => {
+
+  const dados = {
+    title: document.title,
+    text: document.querySelector("h1").textContent,
+    url: window.location.href
+  };
+
+  if (navigator.share) {
+    try {
+      await navigator.share(dados);
+    } catch (erro) {
+      console.log("Compartilhamento cancelado.");
+    }
+  } else {
+    try {
+      await navigator.clipboard.writeText(window.location.href);
+      botaoCompartilhar.textContent = "Link copiado!";
+    } catch (erro) {
+      alert("Não foi possível copiar o link.");
+    }
+  }
+
+});
+</script>
+
+</body>
+</html>
